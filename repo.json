@@ -415,6 +415,47 @@
       ],
       "featured": false,
       "isPrivate": false
+    },
+    {
+      "identifier": "locket-gold-patch",
+      "kind": "patch",
+      "name": "Locket Gold Patch (đã lỗi thời)",
+      "author": "YangJiii",
+      "version": "1.0.0",
+      "summary": "Nâng Locket Gold miễn phí, vĩnh viễn",
+      "description": "Cách nâng Locket Gold mới nhất\n⚠️Lưu ý: Chỉ hoạt động trên Locket Widget dưới bản v2.65.0 (từ v2.65.0 trở lên đã bị patch).\nBước 1: Cài Patch từ Repo này về\nBước 2: Copy nguyên đoạn dữ liệu subscriber\nBước 3: Truy cập web https://dangdi.dev/locket/\nBước 4: Dán dòng chữ vừa nãy copy vào mục dữ liệu json\nBước 5: Nhấn xử lý dữ liệu và bấm vào sao chép\nBước 6: Dán dòng code vừa copy vào mục dữ liệu subscriber hồi nãy\nBước 7: Áp dụng patch và tận hưởng thành quả.",
+      "category": "Locket Widget 💛",
+      "icon": "assets/locket-gold.png",
+      "download": "packages/LocketCustom.3105",
+      "sha256": "5ae759dcefdcfc265bd071040d948de174d1e6531b1ff898f032dfe273e3502c",
+      "publishedAt": "2026-09-06T10:00:00Z",
+      "size": 3697,
+      "tags": ["Locket Widget 💛", "Patch"],
+      "screenshots": [
+        "assets/IMG_0223.jpeg"
+      ],
+      "supportedOS": [
+        {
+          "minimum": "17.0",
+          "maximum": "18.7.10"
+        },
+        {
+          "minimum": "26.0",
+          "maximum": "26.7.2"
+        },
+        {
+          "minimum": "27.0",
+          "maximum": "27.2"
+        },
+        {
+          "minimum": "27.3",
+          "maximum": "27.3",
+          "builds": ["24C5037i"]
+        }
+      ],
+      "featured": false,
+      "isPrivate": true,
+      "password": "3105"
     }
   ]
 }
